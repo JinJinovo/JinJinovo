@@ -1,40 +1,62 @@
 <div align="center">
 
-# Hi there, I'm JinJinovo 👋
+<img src="assets/hero-banner-1200x320.png" alt="JinJinovo - AI Agent Tooling & Hardware Lab" width="100%" />
 
-**AI Agent 工具开发 · FPGA / DMA 硬件研究 · 效率插件折腾者**
+<br/><br/>
 
-*Building native AI Agent extensions, MCP Apps & low-level hardware utilities.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-JinJinovo-181717?style=flat-square&logo=github)](https://github.com/JinJinovo)
-[![Discord](https://img.shields.io/badge/Discord-@jinjinovo-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com)
-[![Followers](https://img.shields.io/github/followers/JinJinovo?style=flat-square&color=2563eb&label=Followers)](https://github.com/JinJinovo?tab=followers)
+[![GitHub](https://img.shields.io/badge/GitHub-JinJinovo-0F172A?style=for-the-badge&logo=github)](https://github.com/JinJinovo)
+[![Discord](https://img.shields.io/badge/Discord-@jinjinovo-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com)
+[![Followers](https://img.shields.io/github/followers/JinJinovo?style=for-the-badge&color=2563EB&label=Followers)](https://github.com/JinJinovo?tab=followers)
+[![Release](https://img.shields.io/github/v/release/JinJinovo/antigravity-community-plugin-store?style=for-the-badge&color=0891B2&label=Plugin%20Store)](https://github.com/JinJinovo/antigravity-community-plugin-store/releases)
 
 </div>
 
 ---
 
-### 🧑‍💻 关于我 / About Me
+### 关于我 · About Me
 
-- 🌱 专注 **Google Antigravity / MCP App** 插件生态、自动化工作流与零依赖桌面小工具；
-- 🔧 涉猎 **PCIe / FPGA / PCILeech / DMA** 硬件测试与底层固件研究；
-- 💬 欢迎交流与合作，可通过 **Discord (`@jinjinovo`)** 或 GitHub Issue 联系我。
+- 专注 **Google Antigravity / MCP Apps** 插件生态与零外部依赖的桌面效率工具开发；
+- 长期研究 **PCIe / FPGA / PCILeech / DMA** 硬件测试与底层固件工程；
+- 欢迎交流、提 Issue 或合作，可通过 **Discord (`@jinjinovo`)** 联系我。
 
 ---
 
-### 🚀 精选开源项目 / Featured Projects
+### 精选开源项目 · Featured Projects
 
-| 项目 / Project | 简介 / Description | 分类 |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/JinJinovo/antigravity-community-plugin-store">Antigravity 社区插件市场</a></h3>
+      <p>直接内置在 Google Antigravity 侧边栏中的 <strong>MCP App</strong> 插件与技能市场，零外部依赖，支持万级子技能展开、英文简介自动汉化与后台异步进度条安装。</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/JinJinovo/antigravity-community-plugin-store?style=flat-square&color=2563EB" alt="Stars" />
+        <img src="https://img.shields.io/badge/MCP%20App-PowerShell-0F172A?style=flat-square" alt="MCP App" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/JinJinovo/JinJin-DMA-TEST">JinJin-DMA-TEST</a></h3>
+      <p>可视化 <strong>DMA 硬件性能测试工具</strong>，支持延迟测试、吞吐量测试与完整压测流程，内置中英双语切换与明暗主题。</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/JinJinovo/JinJin-DMA-TEST?style=flat-square&color=2563EB" alt="Stars" />
+        <img src="https://img.shields.io/badge/Hardware-DMA%20Benchmark-0891B2?style=flat-square" alt="Hardware" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+#### FPGA / PCILeech 硬件工程系列
+
+| 仓库 | 目标控制器 / 说明 | 标签 |
 | :--- | :--- | :--- |
-| [**antigravity-community-plugin-store**](https://github.com/JinJinovo/antigravity-community-plugin-store) | 内置于 Google Antigravity 侧边栏的社区插件与技能市场（MCP App），零外部依赖，支持万级子技能展开与一键安装。<br/>*Native Community Plugin & Skill Store MCP App embedded in Google Antigravity.* | `MCP App` `Plugin` |
-| [**JinJin-DMA-TEST**](https://github.com/JinJinovo/JinJin-DMA-TEST) | DMA 硬件性能可视化测试工具，支持延迟、吞吐量测试、中英双语与明暗主题切换。<br/>*Visual DMA hardware performance benchmark tool (latency, throughput, bilingual UI).* | `Hardware` `Tool` |
-| [**Pcileech-FL1100-main**](https://github.com/JinJinovo/Pcileech-FL1100-main) | 基于 FL1100 控制器的 PCILeech FPGA 相关配置与工程。<br/>*PCILeech FPGA project for FL1100.* | `FPGA` `PCILeech` |
-| [**Pcileech-INTEL1000PT**](https://github.com/JinJinovo/Pcileech-INTEL1000PT) | 基于 Intel 1000PT 网卡的 PCILeech FPGA 相关工程。<br/>*PCILeech FPGA project for Intel 1000PT.* | `FPGA` `PCILeech` |
-| [**Pcileech-GL9755-SD**](https://github.com/JinJinovo/Pcileech-GL9755-SD) | 基于 GL9755 SD 控制器的 PCILeech FPGA 相关工程。<br/>*PCILeech FPGA project for GL9755 SD.* | `FPGA` `PCILeech` |
+| [**Pcileech-FL1100-main**](https://github.com/JinJinovo/Pcileech-FL1100-main) | 基于 FL1100 控制器的 PCILeech FPGA 工程 | `FPGA` `PCILeech` |
+| [**Pcileech-INTEL1000PT**](https://github.com/JinJinovo/Pcileech-INTEL1000PT) | 基于 Intel 1000PT 网卡的 PCILeech FPGA 工程 | `FPGA` `PCILeech` |
+| [**Pcileech-GL9755-SD**](https://github.com/JinJinovo/Pcileech-GL9755-SD) | 基于 GL9755 SD 控制器的 PCILeech FPGA 工程 | `FPGA` `PCILeech` |
 
 ---
 
-### 🛠️ 技术栈 / Tech Stack
+### 技术栈 · Tech Stack
+
+<div align="left">
 
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -42,3 +64,6 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Verilog](https://img.shields.io/badge/FPGA%20/%20Verilog-0F172A?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP%20Apps-2563EB?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+</div>
